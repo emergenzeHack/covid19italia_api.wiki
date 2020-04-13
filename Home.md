@@ -7,9 +7,9 @@ Le API sono un modo semplice di interrogare i dataset i cui elementi hanno quest
 
 `
 * issue: {
-body: ".....", -> segnalazione da form con tutti i campi in formato YAML
-created_at: "2020-04-12T03:32:01+00:00", -> data di ricezione della segnalazione
-data: { -> tutti i dati della segnalazione
+* * body: ".....", -> segnalazione da form con tutti i campi in formato YAML
+* * created_at: "2020-04-12T03:32:01+00:00", -> data di ricezione della segnalazione
+* * data: { -> tutti i dati della segnalazione
 Descrizione: "....",
 Email: "...",
 Link: "...",
