@@ -25,7 +25,7 @@ Link: "...",
 * regione: "Lombardia", -> Regione della segnalazione
 * title: "Trattoria Pegaso specialità di pesce e carne, consegna a domicilio #Gavardo #Brescia", -> Titolo della segnalazione
 * updated_at: "2020-04-12T13:38:18+00:00", -> data di aggiornamento della segnalazione
-* url: "https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/2414" -> link dell'issue Github alla * * segnalazione
+* url: "https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/2414" -> link dell'issue Github alla segnalazione
 },
 * number: 2414, -> numero dell'issue Github relativo alla segnalazione
 * state: "open", -> stato della segnalazione
